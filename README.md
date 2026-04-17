@@ -48,9 +48,9 @@ To regenerate after editing `scripts/build-brand-assets.mjs`:
 node scripts/build-brand-assets.mjs
 ```
 
-Public URLs (once repo is pushed):
-- `raw.githubusercontent.com/{USERNAME}/damda/main/brand-assets/damda-mark-avatar.png`
-- `damdahome.ca/brand-assets/damda-mark-avatar.png` (Cloudflare Pages serves repo files directly)
+Public URLs:
+- `https://raw.githubusercontent.com/damdahome/web/main/brand-assets/damda-mark-avatar.png`
+- `https://damdahome.ca/brand-assets/damda-mark-avatar.png` (Cloudflare Pages serves repo files directly)
 
 See `brand-assets/README.md` for usage rules.
 

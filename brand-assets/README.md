@@ -57,18 +57,21 @@ cd C:/damda
 git init  # if not already a git repo
 git add brand-assets/
 git commit -m "Add Damda brand assets v1.0"
-git remote add origin https://github.com/{YOUR_USERNAME}/{REPO_NAME}.git
+git remote add origin https://github.com/damdahome/web.git
 git push -u origin main
 ```
 
 Once pushed, each file is accessible via:
 ```
-https://raw.githubusercontent.com/{USERNAME}/{REPO}/main/brand-assets/damda-mark.svg
+https://raw.githubusercontent.com/damdahome/web/main/brand-assets/damda-mark.svg
+https://raw.githubusercontent.com/damdahome/web/main/brand-assets/damda-mark-avatar.png
+https://raw.githubusercontent.com/damdahome/web/main/brand-assets/damda-lockup-horizontal.png
 ```
 
-Example (if repo is `damda-brand`):
+Once the site is live on Cloudflare Pages, the same files are also served from the Damda domain:
 ```
-https://raw.githubusercontent.com/{USERNAME}/damda-brand/main/brand-assets/damda-lockup-horizontal.svg
+https://damdahome.ca/brand-assets/damda-mark-avatar.png
+https://damdahome.ca/brand-assets/damda-lockup-horizontal.png
 ```
 
 Paste that URL into email signature image source, Calendly profile image field, or any other tool that accepts an image URL.
